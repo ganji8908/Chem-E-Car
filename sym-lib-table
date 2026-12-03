@@ -1,7 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "YD-ESP32-S3")(type "KiCad")(uri "${KIPRJMOD}/libs/YD-ESP32-S3.kicad_sym")(options "")(descr "Project copy, 3V3 pins set to power input"))
-  (lib (name "1_my_custom_symbol_library")(type "KiCad")(uri "${KIPRJMOD}/libs/1_my_custom_symbol_library.kicad_sym")(options "")(descr "Extracted from schematic"))
-  (lib (name "EC_Conversion_Board")(type "KiCad")(uri "${KIPRJMOD}/libs/EC_Conversion_Board.kicad_sym")(options "")(descr "Extracted from schematic"))
-  (lib (name "RFP30N06LE")(type "KiCad")(uri "${KIPRJMOD}/libs/RFP30N06LE.kicad_sym")(options "")(descr "Extracted from schematic"))
-)
