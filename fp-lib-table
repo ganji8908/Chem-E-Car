@@ -1,0 +1,8 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "YD-ESP32-S3")(type "KiCad")(uri "C:/Users/isaak/Downloads/YD-ESP32-S3-main/YD-ESP32-S3.pretty")(options "")(descr ""))
+  (lib (name "TerminalBlock_Molence")(type "KiCad")(uri "${KIPRJMOD}/libs/TerminalBlock_Molence.pretty")(options "")(descr "Extracted from Conductivityv5.kicad_pcb"))
+  (lib (name "1molence")(type "KiCad")(uri "${KIPRJMOD}/libs/1molence.pretty")(options "")(descr "Extracted from Conductivityv5.kicad_pcb"))
+  (lib (name "1_My_custom_library")(type "KiCad")(uri "${KIPRJMOD}/libs/1_My_custom_library.pretty")(options "")(descr "Extracted from Conductivityv5.kicad_pcb"))
+  (lib (name "Conductivity_Custom")(type "KiCad")(uri "${KIPRJMOD}/libs/Conductivity_Custom.pretty")(options "")(descr "Project footprints"))
+)
